@@ -1,0 +1,13 @@
+C:\Users\PC\Desktop\prueba\Cajero\Cajero\bin\Debug\Cajero.exe.config
+C:\Users\PC\Desktop\prueba\Cajero\Cajero\bin\Debug\Cajero.exe
+C:\Users\PC\Desktop\prueba\Cajero\Cajero\bin\Debug\Cajero.pdb
+C:\Users\PC\Desktop\prueba\Cajero\Cajero\obj\Debug\Cajero.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\prueba\Cajero\Cajero\obj\Debug\Cajero.FormCajero.resources
+C:\Users\PC\Desktop\prueba\Cajero\Cajero\obj\Debug\Cajero.FormHistorial.resources
+C:\Users\PC\Desktop\prueba\Cajero\Cajero\obj\Debug\Cajero.FormLogin.resources
+C:\Users\PC\Desktop\prueba\Cajero\Cajero\obj\Debug\Cajero.FormResumen.resources
+C:\Users\PC\Desktop\prueba\Cajero\Cajero\obj\Debug\Cajero.Properties.Resources.resources
+C:\Users\PC\Desktop\prueba\Cajero\Cajero\obj\Debug\Cajero.csproj.GenerateResource.cache
+C:\Users\PC\Desktop\prueba\Cajero\Cajero\obj\Debug\Cajero.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\prueba\Cajero\Cajero\obj\Debug\Cajero.exe
+C:\Users\PC\Desktop\prueba\Cajero\Cajero\obj\Debug\Cajero.pdb

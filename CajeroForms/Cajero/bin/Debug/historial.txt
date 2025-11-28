@@ -1,0 +1,2 @@
+Cuenta:Cuenta Débito | Monto:2000 | Antes:5000 | Después:3000 | Fecha:28/11/2025 14:48:11 | Codigo:C1785140
+Cuenta:Cuenta Ahorro | Monto:1000 | Antes:5000 | Después:4000 | Fecha:28/11/2025 14:49:19 | Codigo:2EEB805F

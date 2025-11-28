@@ -1,0 +1,14 @@
+C:\Users\PC\Desktop\prueba\Prueba Examen Final\Prueba Examen Final\bin\Debug\net8.0\Prueba Examen Final.exe
+C:\Users\PC\Desktop\prueba\Prueba Examen Final\Prueba Examen Final\bin\Debug\net8.0\Prueba Examen Final.deps.json
+C:\Users\PC\Desktop\prueba\Prueba Examen Final\Prueba Examen Final\bin\Debug\net8.0\Prueba Examen Final.runtimeconfig.json
+C:\Users\PC\Desktop\prueba\Prueba Examen Final\Prueba Examen Final\bin\Debug\net8.0\Prueba Examen Final.dll
+C:\Users\PC\Desktop\prueba\Prueba Examen Final\Prueba Examen Final\bin\Debug\net8.0\Prueba Examen Final.pdb
+C:\Users\PC\Desktop\prueba\Prueba Examen Final\Prueba Examen Final\obj\Debug\net8.0\Prueba Examen Final.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\prueba\Prueba Examen Final\Prueba Examen Final\obj\Debug\net8.0\Prueba Examen Final.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\prueba\Prueba Examen Final\Prueba Examen Final\obj\Debug\net8.0\Prueba Examen Final.AssemblyInfo.cs
+C:\Users\PC\Desktop\prueba\Prueba Examen Final\Prueba Examen Final\obj\Debug\net8.0\Prueba Examen Final.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\prueba\Prueba Examen Final\Prueba Examen Final\obj\Debug\net8.0\Prueba Examen Final.dll
+C:\Users\PC\Desktop\prueba\Prueba Examen Final\Prueba Examen Final\obj\Debug\net8.0\refint\Prueba Examen Final.dll
+C:\Users\PC\Desktop\prueba\Prueba Examen Final\Prueba Examen Final\obj\Debug\net8.0\Prueba Examen Final.pdb
+C:\Users\PC\Desktop\prueba\Prueba Examen Final\Prueba Examen Final\obj\Debug\net8.0\Prueba Examen Final.genruntimeconfig.cache
+C:\Users\PC\Desktop\prueba\Prueba Examen Final\Prueba Examen Final\obj\Debug\net8.0\ref\Prueba Examen Final.dll
